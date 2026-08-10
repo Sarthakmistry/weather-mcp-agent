@@ -1,0 +1,12 @@
+command:
+  - "python"
+  - "weather_mcp_server.py"
+
+resources:
+  - name: requirements
+    source:
+      path: ./requirements.txt
+
+env:
+  - name: NWS_CONTACT_EMAIL
+    value: "sarthakmistry44@gmail.com"
